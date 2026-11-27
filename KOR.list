@@ -1,13 +1,17 @@
 #Instagram
-DOMAIN-SUFFIX,instagram.com,Instagram_韩国
-DOMAIN-SUFFIX,cdninstagram.com,Instagram_韩国
-DOMAIN-SUFFIX,instagr.am,Instagram_韩国
-DOMAIN-KEYWORD,instagram,Instagram_韩国
-DOMAIN-SUFFIX,fbsbx.com,Instagram_韩国
-DOMAIN-SUFFIX,fbsbx.net,Instagram_韩国
-DOMAIN-SUFFIX,fbcdn.net,Instagram_韩国
-DOMAIN-SUFFIX,fbcdn.com,Instagram_韩国
-DOMAIN,fbcdn-a.akamaihd.net,Instagram_韩国
+DOMAIN-SUFFIX,instagram.com,Instagram_港韩
+DOMAIN-SUFFIX,cdninstagram.com,Instagram_港韩
+DOMAIN-SUFFIX,instagr.am,Instagram_港韩
+DOMAIN-KEYWORD,instagram,Instagram_港韩
+DOMAIN-SUFFIX,fbsbx.com,Instagram_港韩
+DOMAIN-SUFFIX,fbsbx.net,Instagram_港韩
+DOMAIN-SUFFIX,fbcdn.net,Instagram_港韩
+DOMAIN-SUFFIX,fbcdn.com,Instagram_港韩
+DOMAIN,fbcdn-a.akamaihd.net,Instagram_港韩
 
 #韩语打字
-DOMAIN-SUFFIX,hancomtaja.com,Instagram_韩国
+DOMAIN-SUFFIX,hancomtaja.com,韩国节点
+
+#REX韩剧tv模块
+DOMAIN,hxqapi.hiyun.tv,韩国节点
+DOMAIN-KEYWORD,hanju,韩国节点
